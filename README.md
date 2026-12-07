@@ -82,7 +82,7 @@ I'm passionate about problem-solving, Data Structures and Algorithms, and buildi
     <i>"Thoughts, learnings &amp; things worth sharing."</i>
   </p>
 
-  <a href="https://medium.com/@yuvrizz">
+  <a href="https://medium.com/@yuvrizz.md">
     <img src="./assets/medium-1.svg"
          width="100%"
          alt="Latest Medium article"/>
@@ -90,7 +90,7 @@ I'm passionate about problem-solving, Data Structures and Algorithms, and buildi
 
   <br/>
 
-  <a href="https://medium.com/@yuvrizz">
+  <a href="https://medium.com/@yuvrizz.md">
     <img src="./assets/medium-2.svg"
          width="100%"
          alt="Second latest Medium article"/>
