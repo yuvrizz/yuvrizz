@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const { XMLParser } = require("fast-xml-parser");
 
-const FEED_URL = "https://medium.com/feed/@yuvrizz";
+const FEED_URL = "https://medium.com/feed/@yuvrizz.md";
 const OUTPUT_DIR = path.join(__dirname, "../assets");
 
 const COLORS = {
